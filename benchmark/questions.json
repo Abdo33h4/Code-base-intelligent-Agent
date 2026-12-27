@@ -1,0 +1,187 @@
+[
+  {
+    "id": "Q1",
+    "type": "question",
+    "split": "tune",
+    "question": "How does authentication work in this project?",
+    "expected": [
+      "auth/login.py::login",
+      "auth/passwords.py::verify_password",
+      "auth/sessions.py::SessionStore.create_session",
+      "users/service.py::UserService.get_user"
+    ]
+  },
+  {
+    "id": "Q2",
+    "type": "question",
+    "split": "test",
+    "question": "Where is the database connection initialized?",
+    "expected": [
+      "db/connection.py::connect",
+      "main.py::build_app"
+    ]
+  },
+  {
+    "id": "Q3",
+    "type": "question",
+    "split": "tune",
+    "question": "Explain the complete payment flow.",
+    "expected": [
+      "orders/service.py::OrderService.checkout",
+      "payments/processor.py::PaymentProcessor.process_payment",
+      "payments/gateway.py::MockGateway.charge_card"
+    ]
+  },
+  {
+    "id": "Q4",
+    "type": "question",
+    "split": "test",
+    "question": "Which function handles user registration?",
+    "expected": [
+      "auth/register.py::register_user"
+    ]
+  },
+  {
+    "id": "Q5",
+    "type": "question",
+    "split": "tune",
+    "question": "What are the main entry points?",
+    "expected": [
+      "main.py::main",
+      "main.py::build_app"
+    ]
+  },
+  {
+    "id": "Q6",
+    "type": "question",
+    "split": "test",
+    "question": "How are passwords stored?",
+    "expected": [
+      "auth/passwords.py::hash_password",
+      "auth/register.py::register_user"
+    ]
+  },
+  {
+    "id": "Q7",
+    "type": "question",
+    "split": "tune",
+    "question": "How is the order total calculated?",
+    "expected": [
+      "cart/pricing.py::order_total",
+      "cart/pricing.py::apply_discount",
+      "cart/pricing.py::shipping_fee"
+    ]
+  },
+  {
+    "id": "Q8",
+    "type": "question",
+    "split": "test",
+    "question": "When does a session expire?",
+    "expected": [
+      "auth/sessions.py::SessionStore.require_user_id",
+      "auth/sessions.py::SessionStore.create_session"
+    ]
+  },
+  {
+    "id": "Q9",
+    "type": "question",
+    "split": "test",
+    "question": "What happens when an order is cancelled?",
+    "expected": [
+      "orders/service.py::OrderService.cancel",
+      "products/inventory.py::Inventory.release"
+    ]
+  },
+  {
+    "id": "B1",
+    "type": "bug",
+    "split": "tune",
+    "question": "AttributeError: 'NoneType' object has no attribute 'password'",
+    "expected": [
+      "auth/login.py::login",
+      "users/service.py::UserService.get_user",
+      "users/repository.py::UserRepository.find_by_email"
+    ]
+  },
+  {
+    "id": "B2",
+    "type": "bug",
+    "split": "test",
+    "question": "Stock went down although the payment was declined.",
+    "expected": [
+      "orders/service.py::OrderService.checkout",
+      "products/inventory.py::Inventory.reserve",
+      "payments/processor.py::PaymentProcessor.process_payment"
+    ]
+  },
+  {
+    "id": "B3",
+    "type": "bug",
+    "split": "test",
+    "question": "PaymentError: unsupported payment method: paypal",
+    "expected": [
+      "payments/processor.py::PaymentProcessor.process_payment",
+      "payments/gateway.py::MockGateway"
+    ]
+  },
+  {
+    "id": "I1",
+    "type": "impact",
+    "split": "tune",
+    "question": "What could break if I modify get_user()?",
+    "expected": [
+      "users/service.py::UserService.get_user",
+      "auth/login.py::login",
+      "auth/register.py::register_user",
+      "users/service.py::UserService.deactivate",
+      "main.py::main"
+    ]
+  },
+  {
+    "id": "I2",
+    "type": "impact",
+    "split": "test",
+    "question": "Which classes depend on BaseRepository?",
+    "expected": [
+      "db/base.py::BaseRepository",
+      "users/repository.py::UserRepository",
+      "products/service.py::ProductRepository",
+      "orders/service.py::OrderRepository"
+    ]
+  },
+  {
+    "id": "I3",
+    "type": "impact",
+    "split": "tune",
+    "question": "What is affected if Inventory.reserve changes?",
+    "expected": [
+      "products/inventory.py::Inventory.reserve",
+      "orders/service.py::OrderService.checkout",
+      "main.py::main"
+    ]
+  },
+  {
+    "id": "I4",
+    "type": "impact",
+    "split": "test",
+    "question": "Who calls validate_email?",
+    "expected": [
+      "utils/validators.py::validate_email",
+      "auth/register.py::register_user"
+    ]
+  },
+  {
+    "id": "N1",
+    "type": "unanswerable",
+    "split": "tune",
+    "question": "How are refund emails sent?",
+    "expected": []
+  },
+  {
+    "id": "N2",
+    "type": "unanswerable",
+    "split": "test",
+    "question": "Which OAuth providers are supported?",
+    "expected": []
+  }
+]

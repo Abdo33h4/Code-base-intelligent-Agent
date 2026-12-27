@@ -1,0 +1,294 @@
+{
+  "Q1": [
+    {
+      "file": "auth/login.py",
+      "symbol": "login",
+      "start_line": 6,
+      "end_line": 12
+    },
+    {
+      "file": "auth/passwords.py",
+      "symbol": "verify_password",
+      "start_line": 15,
+      "end_line": 18
+    },
+    {
+      "file": "auth/sessions.py",
+      "symbol": "SessionStore.create_session",
+      "start_line": 13,
+      "end_line": 16
+    },
+    {
+      "file": "users/service.py",
+      "symbol": "UserService.get_user",
+      "start_line": 9,
+      "end_line": 11
+    }
+  ],
+  "Q2": [
+    {
+      "file": "db/connection.py",
+      "symbol": "connect",
+      "start_line": 19,
+      "end_line": 23
+    },
+    {
+      "file": "main.py",
+      "symbol": "build_app",
+      "start_line": 16,
+      "end_line": 27
+    }
+  ],
+  "Q3": [
+    {
+      "file": "orders/service.py",
+      "symbol": "OrderService.checkout",
+      "start_line": 22,
+      "end_line": 33
+    },
+    {
+      "file": "payments/processor.py",
+      "symbol": "PaymentProcessor.process_payment",
+      "start_line": 9,
+      "end_line": 15
+    },
+    {
+      "file": "payments/gateway.py",
+      "symbol": "MockGateway.charge_card",
+      "start_line": 10,
+      "end_line": 14
+    }
+  ],
+  "Q4": [
+    {
+      "file": "auth/register.py",
+      "symbol": "register_user",
+      "start_line": 7,
+      "end_line": 12
+    }
+  ],
+  "Q5": [
+    {
+      "file": "main.py",
+      "symbol": "main",
+      "start_line": 30,
+      "end_line": 38
+    },
+    {
+      "file": "main.py",
+      "symbol": "build_app",
+      "start_line": 16,
+      "end_line": 27
+    }
+  ],
+  "Q6": [
+    {
+      "file": "auth/passwords.py",
+      "symbol": "hash_password",
+      "start_line": 9,
+      "end_line": 12
+    },
+    {
+      "file": "auth/register.py",
+      "symbol": "register_user",
+      "start_line": 7,
+      "end_line": 12
+    }
+  ],
+  "Q7": [
+    {
+      "file": "cart/pricing.py",
+      "symbol": "order_total",
+      "start_line": 18,
+      "end_line": 21
+    },
+    {
+      "file": "cart/pricing.py",
+      "symbol": "apply_discount",
+      "start_line": 9,
+      "end_line": 11
+    },
+    {
+      "file": "cart/pricing.py",
+      "symbol": "shipping_fee",
+      "start_line": 14,
+      "end_line": 15
+    }
+  ],
+  "Q8": [
+    {
+      "file": "auth/sessions.py",
+      "symbol": "SessionStore.require_user_id",
+      "start_line": 18,
+      "end_line": 23
+    },
+    {
+      "file": "auth/sessions.py",
+      "symbol": "SessionStore.create_session",
+      "start_line": 13,
+      "end_line": 16
+    }
+  ],
+  "Q9": [
+    {
+      "file": "orders/service.py",
+      "symbol": "OrderService.cancel",
+      "start_line": 35,
+      "end_line": 42
+    },
+    {
+      "file": "products/inventory.py",
+      "symbol": "Inventory.release",
+      "start_line": 19,
+      "end_line": 22
+    }
+  ],
+  "B1": [
+    {
+      "file": "auth/login.py",
+      "symbol": "login",
+      "start_line": 6,
+      "end_line": 12
+    },
+    {
+      "file": "users/service.py",
+      "symbol": "UserService.get_user",
+      "start_line": 9,
+      "end_line": 11
+    },
+    {
+      "file": "users/repository.py",
+      "symbol": "UserRepository.find_by_email",
+      "start_line": 9,
+      "end_line": 14
+    }
+  ],
+  "B2": [
+    {
+      "file": "orders/service.py",
+      "symbol": "OrderService.checkout",
+      "start_line": 22,
+      "end_line": 33
+    },
+    {
+      "file": "products/inventory.py",
+      "symbol": "Inventory.reserve",
+      "start_line": 12,
+      "end_line": 17
+    },
+    {
+      "file": "payments/processor.py",
+      "symbol": "PaymentProcessor.process_payment",
+      "start_line": 9,
+      "end_line": 15
+    }
+  ],
+  "B3": [
+    {
+      "file": "payments/processor.py",
+      "symbol": "PaymentProcessor.process_payment",
+      "start_line": 9,
+      "end_line": 15
+    },
+    {
+      "file": "payments/gateway.py",
+      "symbol": "MockGateway",
+      "start_line": 6,
+      "end_line": 18
+    }
+  ],
+  "I1": [
+    {
+      "file": "users/service.py",
+      "symbol": "UserService.get_user",
+      "start_line": 9,
+      "end_line": 11
+    },
+    {
+      "file": "auth/login.py",
+      "symbol": "login",
+      "start_line": 6,
+      "end_line": 12
+    },
+    {
+      "file": "auth/register.py",
+      "symbol": "register_user",
+      "start_line": 7,
+      "end_line": 12
+    },
+    {
+      "file": "users/service.py",
+      "symbol": "UserService.deactivate",
+      "start_line": 17,
+      "end_line": 23
+    },
+    {
+      "file": "main.py",
+      "symbol": "main",
+      "start_line": 30,
+      "end_line": 38
+    }
+  ],
+  "I2": [
+    {
+      "file": "db/base.py",
+      "symbol": "BaseRepository",
+      "start_line": 5,
+      "end_line": 27
+    },
+    {
+      "file": "users/repository.py",
+      "symbol": "UserRepository",
+      "start_line": 6,
+      "end_line": 14
+    },
+    {
+      "file": "products/service.py",
+      "symbol": "ProductRepository",
+      "start_line": 7,
+      "end_line": 8
+    },
+    {
+      "file": "orders/service.py",
+      "symbol": "OrderRepository",
+      "start_line": 8,
+      "end_line": 12
+    }
+  ],
+  "I3": [
+    {
+      "file": "products/inventory.py",
+      "symbol": "Inventory.reserve",
+      "start_line": 12,
+      "end_line": 17
+    },
+    {
+      "file": "orders/service.py",
+      "symbol": "OrderService.checkout",
+      "start_line": 22,
+      "end_line": 33
+    },
+    {
+      "file": "main.py",
+      "symbol": "main",
+      "start_line": 30,
+      "end_line": 38
+    }
+  ],
+  "I4": [
+    {
+      "file": "utils/validators.py",
+      "symbol": "validate_email",
+      "start_line": 10,
+      "end_line": 15
+    },
+    {
+      "file": "auth/register.py",
+      "symbol": "register_user",
+      "start_line": 7,
+      "end_line": 12
+    }
+  ],
+  "N1": [],
+  "N2": []
+}

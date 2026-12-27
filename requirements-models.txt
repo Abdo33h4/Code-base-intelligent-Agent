@@ -1,0 +1,7 @@
+# real models (versions seen on Kaggle, Python 3.13)
+-r requirements.txt
+torch==2.11.0
+transformers==5.27.1
+sentence-transformers==6.3.0
+accelerate
+bitsandbytes==0.51.0
