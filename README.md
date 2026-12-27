@@ -16,9 +16,9 @@ This repository is my official submission for the [**Tips Hindawi**](https://www
 
 | Field | Value |
 |---|---|
-| Full Name | **[Your Full Name]** |
-| Project Name | **CodeScope AI** |
-| GitHub Username | **[Your GitHub Username]** |
+| Full Name | **[Abdelrhman Yasser]** |
+| Project Name | **Code Mind** |
+| GitHub Username | **[Abdo33h4]** |
 | Challenge Batch | June–July 2026 |
 | Training Program | Large Language Models (LLMs) Program |
 | Organization | [**Edrak for AI**](https://edrak4ai.com/en) |
@@ -66,6 +66,7 @@ The project is built as a Streamlit web application and includes two sample repo
 | **FAISS** | Vector similarity search |
 | **Sentence Transformers** | Optional code embedding and reranking models |
 | **NetworkX** | Dependency graph construction and traversal |
+| **RAG** | Explore Project |
 | **LangGraph** | Orchestration of the agent workflow |
 | **LangChain Core** | Prompt templates |
 | **PyTorch & Transformers** | Optional local language-model support |
@@ -76,16 +77,7 @@ The project is built as a Streamlit web application and includes two sample repo
 
 ## ⚙️ Installation
 
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/codescope-ai.git
-cd codescope-ai
-```
-
-Replace `<YOUR_GITHUB_USERNAME>` with your GitHub username.
-
-### 2. Create a virtual environment
+### 1. Create a virtual environment
 
 **Windows (PowerShell):**
 
@@ -103,14 +95,14 @@ source .venv/bin/activate
 
 Python 3.12 was used for the recorded local CPU test suite. The optional model experiments were run in a Python 3.13 Kaggle environment.
 
-### 3. Install the core dependencies
+### 2. Install the core dependencies
 
 ```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 4. (Optional) Install model dependencies
+### 3. (Optional) Install model dependencies
 
 The application can be explored without downloading local language models. To enable the optional embedding, reranking, and local-model components, install:
 
@@ -120,7 +112,7 @@ pip install -r requirements-models.txt
 
 Local model loading requires suitable hardware and memory. The recorded local-model experiments were performed on Kaggle with Tesla T4 GPUs; a GPU with 4 GB VRAM is not sufficient for the tested configurations.
 
-### 5. Configure an LLM provider
+### 4. Configure an LLM provider
 
 You can use the application in search-only mode, or connect an LLM.
 
@@ -149,7 +141,7 @@ Never commit API keys, `.env` files, or other secrets to GitHub. When using a ho
 
 The sidebar also provides optional controls for a local language model and a remote model endpoint. These options require the corresponding model environment and hardware/server setup.
 
-### 6. Run the application
+### 5. Run the application
 
 ```bash
 streamlit run app.py
@@ -157,7 +149,7 @@ streamlit run app.py
 
 Streamlit will print a local URL (usually `http://localhost:8501`) that you can open in your browser.
 
-### 7. Run the tests
+### 6. Run the tests
 
 ```bash
 python -m pytest -q
@@ -221,35 +213,26 @@ and explain the confirmed behavior.
 The application is built with Streamlit and includes the following views:
 
 - Dashboard
+<img width="1611" height="732" alt="image" src="https://github.com/user-attachments/assets/8bcebe42-9948-4469-a19a-880ca240e1c1" />
+
 - Code Explorer
+<img width="1212" height="695" alt="image" src="https://github.com/user-attachments/assets/54925349-b78e-4935-9b1d-40f00d7347f0" />
+
 - Dependency Graph
+<img width="1562" height="731" alt="image" src="https://github.com/user-attachments/assets/aa637467-adba-41ab-8933-fcaab911051b" />
+
 - Ask
+<img width="1623" height="732" alt="image" src="https://github.com/user-attachments/assets/f7f59a8e-4161-42a2-af44-c64d9f134850" />
+
 - Bug Investigation
+<img width="1606" height="727" alt="image" src="https://github.com/user-attachments/assets/d3226b44-d5ba-4b96-8604-2bda8893fa87" />
+
 - Impact Analysis
+<img width="1620" height="733" alt="image" src="https://github.com/user-attachments/assets/4bf6c2ea-807e-4180-b8d4-ee814bd836d1" />
+
 - Evaluation
+<img width="1607" height="737" alt="image" src="https://github.com/user-attachments/assets/5f501499-2307-471c-89a3-f21b2d30f626" />
 
-**Screenshots and demo video:** Add your own screenshots or a short screen recording here before submission.
-
-Suggested screenshot locations:
-
-```text
-docs/
-└── images/
-    ├── dashboard.png
-    ├── explorer.png
-    ├── dependency-graph.png
-    ├── ask-answer.png
-    ├── bug-investigation.png
-    └── impact-analysis.png
-```
-
-When the screenshots are added, embed them in this section using Markdown, for example:
-
-```markdown
-![CodeScope AI Dashboard](docs/images/dashboard.png)
-```
-
----
 
 ## 📈 Results
 
@@ -297,28 +280,3 @@ This project was developed as part of the [**Tips Hindawi**](https://www.tipshin
 [Tips Hindawi](https://www.tipshindawi.com/) is the internships department of [**Edrak for AI**](https://edrak4ai.com/en), and the challenge encourages participants to build real-world projects, apply practical skills, and showcase their work through GitHub.
 
 For more information about the challenge, training programs, and upcoming batches, visit the official [Tips Hindawi](https://www.tipshindawi.com/) website.
-
----
-
-## 📄 Additional Documentation
-
-- [Architecture](docs/ARCHITECTURE.md)
-- [Agent Workflow](docs/WORKFLOW.md)
-- [Retrieval Results](docs/RETRIEVAL_RESULTS.md)
-- [Agent Results](docs/AGENT_RESULTS.md)
-- [Discussion Guide](docs/DISCUSSION_GUIDE.md)
-- [Testing Status](TESTING_STATUS.md)
-
----
-
-## ⚠️ Limitations
-
-- The current parser and indexing workflow focus on Python repositories.
-- Static analysis cannot resolve every dynamic call or infer every object's type.
-- Citation verification checks source references and consistency, but does not prove semantic correctness.
-- Evaluation datasets are small and include demo repositories; results should be treated as preliminary.
-- Hosted LLM providers receive retrieved code snippets. Review privacy requirements before using the tool with sensitive repositories.
-
----
-
-**Built for developers who want to understand code, not just search through it.**
