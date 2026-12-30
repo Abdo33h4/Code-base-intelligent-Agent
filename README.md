@@ -23,7 +23,6 @@ This repository is my official submission for the [**Tips Hindawi**](https://www
 | Training Program | Large Language Models (LLMs) Program |
 | Organization | [**Edrak for AI**](https://edrak4ai.com/en) |
 
-> Before publishing, replace the Full Name and GitHub Username placeholders with your details.
 
 ---
 
